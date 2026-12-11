@@ -1,8 +1,8 @@
 # Our Sword Remote
 
-Android remote-control app for **Our Sword**. Pair your phone by scanning a QR code, then control the app over your local Wi-Fi network.
+Android remote-control app for **Our Sword**. Pair your phone by scanning a QR code, then control the app over your local Wi-Fi network. Search the Bible on the PC from your phone, and tap a result to go there.
 
-[![Download APK](https://img.shields.io/badge/Download-APK%20v1.5.0-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Khxmt/our-sword-bible-remote/releases/download/1.5.0/OurSwordRemote-1.5.0.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK%20v1.6.0-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Khxmt/our-sword-bible-remote/releases/download/1.6.0/OurSwordRemote-1.6.0.apk)
 
 ---
 
@@ -10,7 +10,7 @@ Android remote-control app for **Our Sword**. Pair your phone by scanning a QR c
 
 | Version | File | Size | Min. Android |
 |---------|------|------|--------------|
-| 1.5.0 (build 6) | [OurSwordRemote-1.5.0.apk](https://github.com/Khxmt/our-sword-bible-remote/releases/download/1.5.0/OurSwordRemote-1.5.0.apk) | 2.0 MB | Android 8.0 (API 26) |
+| 1.6.0 (build 7) | [OurSwordRemote-1.6.0.apk](https://github.com/Khxmt/our-sword-bible-remote/releases/download/1.6.0/OurSwordRemote-1.6.0.apk) | 2.1 MB | Android 8.0 (API 26) |
 
 All versions are on the [Releases page](https://github.com/Khxmt/our-sword-bible-remote/releases).
 
@@ -19,11 +19,11 @@ All versions are on the [Releases page](https://github.com/Khxmt/our-sword-bible
 SHA-256:
 
 ```
-1934a6715792f648384d118412f3507271668f6263932a410f7e56ab5549c547
+824ea955ccee71374c43b3b0162f101191c9e025d3afd257702a7722b3cae51c
 ```
 
-- **Windows (PowerShell):** `Get-FileHash OurSwordRemote-1.5.0.apk -Algorithm SHA256`
-- **macOS / Linux:** `shasum -a 256 OurSwordRemote-1.5.0.apk`
+- **Windows (PowerShell):** `Get-FileHash OurSwordRemote-1.6.0.apk -Algorithm SHA256`
+- **macOS / Linux:** `shasum -a 256 OurSwordRemote-1.6.0.apk`
 
 ---
 
@@ -49,9 +49,10 @@ Pairing links in the form `oursword-remote://pair...` also open the app directly
 
 ## Requirements
 
-- Android 8.0 (Oreo) or newer
+- Android 8.0 (Oreo) or newer. On Android 17 the app asks for the local-network permission.
 - Wi-Fi connection on the same local network as the target device
 - Camera (for scanning the pairing QR code)
+- To use Bible search, the PC must run a version of Our Sword Bible with the remote `search` feature and the phone remote turned on (Settings → Experimental → Phone remote control). On an older version there is no Search menu item and nothing is sent, and everything else works as usual.
 
 ## Permissions
 
@@ -76,5 +77,5 @@ Download the newer APK from the [Releases page](https://github.com/Khxmt/our-swo
 ## App info
 
 - **Package name:** `org.oursword.remote`
-- **Version:** 1.5.0 (version code 6)
+- **Version:** 1.6.0 (version code 7)
 - **Target SDK:** 37
